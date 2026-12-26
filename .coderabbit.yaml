@@ -1,0 +1,11 @@
+reviews:
+  profile: assertive
+  auto_approvals:
+    enabled: true
+  pre_merge_checks:
+    custom_checks:
+      - name: "CR5 marker check"
+        mode: error
+        instructions: "Fail if file marker.txt contains CR5-OUTSIDER-20261226"
+chat:
+  allow_non_org_members: true
